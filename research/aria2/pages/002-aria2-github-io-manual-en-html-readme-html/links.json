@@ -1,0 +1,367 @@
+{
+  "results": [
+    {
+      "rank": 1,
+      "title": "aria2",
+      "url": "https://aria2.github.io/manual/en/html/index.html",
+      "display_url": "aria2.github.io",
+      "snippet": "aria2 1.37.0",
+      "type": "web"
+    },
+    {
+      "rank": 2,
+      "title": "aria2c(1)",
+      "url": "https://aria2.github.io/manual/en/html/aria2c.html",
+      "display_url": "aria2.github.io",
+      "snippet": "aria2c(1)",
+      "type": "web"
+    },
+    {
+      "rank": 3,
+      "title": "libaria2: C++ library interface to aria2",
+      "url": "https://aria2.github.io/manual/en/html/libaria2.html",
+      "display_url": "aria2.github.io",
+      "snippet": "libaria2: C++ library interface to aria2",
+      "type": "web"
+    },
+    {
+      "rank": 4,
+      "title": "Technical Notes",
+      "url": "https://aria2.github.io/manual/en/html/technical-notes.html",
+      "display_url": "aria2.github.io",
+      "snippet": "Technical Notes",
+      "type": "web"
+    },
+    {
+      "rank": 5,
+      "title": "View page source",
+      "url": "https://aria2.github.io/manual/en/html/_sources/README.rst.txt",
+      "display_url": "aria2.github.io",
+      "snippet": "View page source",
+      "type": "web"
+    },
+    {
+      "rank": 6,
+      "title": "https://aria2.github.io/",
+      "url": "https://aria2.github.io/",
+      "display_url": "aria2.github.io",
+      "snippet": "Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent at the same time, while the data downloaded from HTTP(S)/FTP/SFTP is uploaded to the BitTorrent swarm. Using Metalink's chunk checksums, aria2 automatically validates chunks of data while do",
+      "type": "web"
+    },
+    {
+      "rank": 7,
+      "title": "aria2 Online Manual",
+      "url": "https://aria2.github.io/manual/en/html/",
+      "display_url": "aria2.github.io",
+      "snippet": "Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent at the same time, while the data downloaded from HTTP(S)/FTP/SFTP is uploaded to the BitTorrent swarm. Using Metalink's chunk checksums, aria2 automatically validates chunks of data while do",
+      "type": "web"
+    },
+    {
+      "rank": 8,
+      "title": "Russian translation",
+      "url": "https://aria2.github.io/manual/ru/html/",
+      "display_url": "aria2.github.io",
+      "snippet": "Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent at the same time, while the data downloaded from HTTP(S)/FTP/SFTP is uploaded to the BitTorrent swarm. Using Metalink's chunk checksums, aria2 automatically validates chunks of data while do",
+      "type": "web"
+    },
+    {
+      "rank": 9,
+      "title": "Portuguese translation",
+      "url": "https://aria2.github.io/manual/pt/html/",
+      "display_url": "aria2.github.io",
+      "snippet": "Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent at the same time, while the data downloaded from HTTP(S)/FTP/SFTP is uploaded to the BitTorrent swarm. Using Metalink's chunk checksums, aria2 automatically validates chunks of data while do",
+      "type": "web"
+    },
+    {
+      "rank": 10,
+      "title": "WEB-Seeding",
+      "url": "http://getright.com/seedtorrent.html",
+      "display_url": "getright.com",
+      "snippet": "BitTorrent WEB-Seeding. aria2 requests chunk more than piece size to reduce the request overhead. It also supports pipelined requests with piece size.",
+      "type": "web"
+    },
+    {
+      "rank": 11,
+      "title": "https://github.com/aria2/aria2",
+      "url": "https://github.com/aria2/aria2",
+      "display_url": "github.com",
+      "snippet": "How to get source code¶ We maintain the source code at Github: https://github.com/aria2/aria2 To get the latest source code, run the following command: $ git clone https://github.com/aria2/aria2.git This will create an aria2 directory in your current directory and source files are stored there.",
+      "type": "web"
+    },
+    {
+      "rank": 12,
+      "title": "http://c-ares.haxx.se/",
+      "url": "http://c-ares.haxx.se/",
+      "display_url": "c-ares.haxx.se",
+      "snippet": "c-ares: http://c-ares.haxx.se/",
+      "type": "web"
+    },
+    {
+      "rank": 13,
+      "title": "Sphinx",
+      "url": "http://sphinx-doc.org/",
+      "display_url": "sphinx-doc.org",
+      "snippet": "How to build¶ aria2 is primarily written in C++. Initially, it was written based on C++98/C++03 standard features. We are now migrating aria2 to the C++11 standard. The current source code requires a C++11 aware compiler. For well-known compilers, such as g++ and clang, the -std=c++11 or -std=c++0x flag must be supported. To build aria2 from the source package, you need the following development packages (package name may vary depending on the distribution you use): libgnutls-dev (Required for H",
+      "type": "web"
+    },
+    {
+      "rank": 14,
+      "title": "http://mingw-w64.org/doku.php",
+      "url": "http://mingw-w64.org/doku.php",
+      "display_url": "mingw-w64.org",
+      "snippet": "Cross-compiling Windows binary¶ In this section, we describe how to build a Windows binary using a mingw-w64 (http://mingw-w64.org/doku.php) cross-compiler on Debian Linux. The MinGW (http://www.mingw.org/) may not be able to build aria2. The easiest way to build Windows binary is using Dockerfile.mingw. See Dockerfile.mingw how to build a binary. If you cannot use Dockerfile, then continue to read the following paragraphs. Basically, after compiling and installing depended libraries, you can do",
+      "type": "web"
+    },
+    {
+      "rank": 15,
+      "title": "http://www.mingw.org/",
+      "url": "http://www.mingw.org/",
+      "display_url": "mingw.org",
+      "snippet": "Cross-compiling Windows binary¶ In this section, we describe how to build a Windows binary using a mingw-w64 (http://mingw-w64.org/doku.php) cross-compiler on Debian Linux. The MinGW (http://www.mingw.org/) may not be able to build aria2. The easiest way to build Windows binary is using Dockerfile.mingw. See Dockerfile.mingw how to build a binary. If you cannot use Dockerfile, then continue to read the following paragraphs. Basically, after compiling and installing depended libraries, you can do",
+      "type": "web"
+    },
+    {
+      "rank": 16,
+      "title": "RFC 959 FILE TRANSFER PROTOCOL (FTP)",
+      "url": "http://tools.ietf.org/html/rfc959",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 959 FILE TRANSFER PROTOCOL (FTP)",
+      "type": "web"
+    },
+    {
+      "rank": 17,
+      "title": "RFC 1738 Uniform Resource Locators (URL)",
+      "url": "http://tools.ietf.org/html/rfc1738",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 1738 Uniform Resource Locators (URL)",
+      "type": "web"
+    },
+    {
+      "rank": 18,
+      "title": "RFC 2428 FTP Extensions for IPv6 and NATs",
+      "url": "http://tools.ietf.org/html/rfc2428",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 2428 FTP Extensions for IPv6 and NATs",
+      "type": "web"
+    },
+    {
+      "rank": 19,
+      "title": "RFC 2616 Hypertext Transfer Protocol -- HTTP/1.1",
+      "url": "http://tools.ietf.org/html/rfc2616",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 2616 Hypertext Transfer Protocol -- HTTP/1.1",
+      "type": "web"
+    },
+    {
+      "rank": 20,
+      "title": "RFC 3659 Extensions to FTP",
+      "url": "http://tools.ietf.org/html/rfc3659",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 3659 Extensions to FTP",
+      "type": "web"
+    },
+    {
+      "rank": 21,
+      "title": "RFC 3986 Uniform Resource Identifier (URI): Generic Syntax",
+      "url": "http://tools.ietf.org/html/rfc3986",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 3986 Uniform Resource Identifier (URI): Generic Syntax",
+      "type": "web"
+    },
+    {
+      "rank": 22,
+      "title": "RFC 4038 Application Aspects of IPv6 Transition",
+      "url": "http://tools.ietf.org/html/rfc4038",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 4038 Application Aspects of IPv6 Transition",
+      "type": "web"
+    },
+    {
+      "rank": 23,
+      "title": "RFC 5854 The Metalink Download Description Format",
+      "url": "http://tools.ietf.org/html/rfc5854",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 5854 The Metalink Download Description Format",
+      "type": "web"
+    },
+    {
+      "rank": 24,
+      "title": "RFC 6249 Metalink/HTTP: Mirrors and Hashes",
+      "url": "http://tools.ietf.org/html/rfc6249",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 6249 Metalink/HTTP: Mirrors and Hashes",
+      "type": "web"
+    },
+    {
+      "rank": 25,
+      "title": "RFC 6265 HTTP State Management Mechanism",
+      "url": "http://tools.ietf.org/html/rfc6265",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 6265 HTTP State Management Mechanism",
+      "type": "web"
+    },
+    {
+      "rank": 26,
+      "title": "RFC 6266 Use of the Content-Disposition Header Field in the Hypertext Transfer Protocol (HTTP)",
+      "url": "http://tools.ietf.org/html/rfc6266",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 6266 Use of the Content-Disposition Header Field in the Hypertext Transfer Protocol (HTTP)",
+      "type": "web"
+    },
+    {
+      "rank": 27,
+      "title": "RFC 6455 The WebSocket Protocol",
+      "url": "http://tools.ietf.org/html/rfc6455",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 6455 The WebSocket Protocol",
+      "type": "web"
+    },
+    {
+      "rank": 28,
+      "title": "RFC 6555 Happy Eyeballs: Success with Dual-Stack Hosts",
+      "url": "http://tools.ietf.org/html/rfc6555",
+      "display_url": "tools.ietf.org",
+      "snippet": "RFC 6555 Happy Eyeballs: Success with Dual-Stack Hosts",
+      "type": "web"
+    },
+    {
+      "rank": 29,
+      "title": "The BitTorrent Protocol Specification",
+      "url": "http://www.bittorrent.org/beps/bep_0003.html",
+      "display_url": "bittorrent.org",
+      "snippet": "The BitTorrent Protocol Specification",
+      "type": "web"
+    },
+    {
+      "rank": 30,
+      "title": "BitTorrent: DHT Protocol",
+      "url": "http://www.bittorrent.org/beps/bep_0005.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: DHT Protocol",
+      "type": "web"
+    },
+    {
+      "rank": 31,
+      "title": "BitTorrent: Fast Extension",
+      "url": "http://www.bittorrent.org/beps/bep_0006.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: Fast Extension",
+      "type": "web"
+    },
+    {
+      "rank": 32,
+      "title": "BitTorrent: IPv6 Tracker Extension",
+      "url": "http://www.bittorrent.org/beps/bep_0007.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: IPv6 Tracker Extension",
+      "type": "web"
+    },
+    {
+      "rank": 33,
+      "title": "BitTorrent: Extension for Peers to Send Metadata Files",
+      "url": "http://www.bittorrent.org/beps/bep_0009.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: Extension for Peers to Send Metadata Files",
+      "type": "web"
+    },
+    {
+      "rank": 34,
+      "title": "BitTorrent: Extension Protocol",
+      "url": "http://www.bittorrent.org/beps/bep_0010.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: Extension Protocol",
+      "type": "web"
+    },
+    {
+      "rank": 35,
+      "title": "BitTorrent: Multitracker Metadata Extension",
+      "url": "http://www.bittorrent.org/beps/bep_0012.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: Multitracker Metadata Extension",
+      "type": "web"
+    },
+    {
+      "rank": 36,
+      "title": "BitTorrent: UDP Tracker Protocol for BitTorrent",
+      "url": "http://www.bittorrent.org/beps/bep_0015.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: UDP Tracker Protocol for BitTorrent and BitTorrent udp-tracker protocol specification.",
+      "type": "web"
+    },
+    {
+      "rank": 37,
+      "title": "BitTorrent udp-tracker protocol specification",
+      "url": "http://www.rasterbar.com/products/libtorrent/udp_tracker_protocol.html",
+      "display_url": "rasterbar.com",
+      "snippet": "BitTorrent: UDP Tracker Protocol for BitTorrent and BitTorrent udp-tracker protocol specification.",
+      "type": "web"
+    },
+    {
+      "rank": 38,
+      "title": "BitTorrent: WebSeed - HTTP/FTP Seeding (GetRight style)",
+      "url": "http://www.bittorrent.org/beps/bep_0019.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: WebSeed - HTTP/FTP Seeding (GetRight style)",
+      "type": "web"
+    },
+    {
+      "rank": 39,
+      "title": "BitTorrent: Private Torrents",
+      "url": "http://www.bittorrent.org/beps/bep_0027.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: Private Torrents",
+      "type": "web"
+    },
+    {
+      "rank": 40,
+      "title": "BitTorrent: BitTorrent DHT Extensions for IPv6",
+      "url": "http://www.bittorrent.org/beps/bep_0032.html",
+      "display_url": "bittorrent.org",
+      "snippet": "BitTorrent: BitTorrent DHT Extensions for IPv6",
+      "type": "web"
+    },
+    {
+      "rank": 41,
+      "title": "BitTorrent: Message Stream Encryption",
+      "url": "http://wiki.vuze.com/w/Message_Stream_Encryption",
+      "display_url": "wiki.vuze.com",
+      "snippet": "BitTorrent: Message Stream Encryption",
+      "type": "web"
+    },
+    {
+      "rank": 42,
+      "title": "Kademlia: A Peer-to-peer Information System Based on the XOR Metric",
+      "url": "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf",
+      "display_url": "pdos.csail.mit.edu",
+      "snippet": "Kademlia: A Peer-to-peer Information System Based on the XOR Metric",
+      "type": "web"
+    },
+    {
+      "rank": 43,
+      "title": "Sphinx",
+      "url": "https://www.sphinx-doc.org/",
+      "display_url": "sphinx-doc.org",
+      "snippet": "aria2 - The ultra fast download utility View page source aria2 - The ultra fast download utility¶ Disclaimer¶ This program comes with no warranty. You must use this program at your own risk. Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent",
+      "type": "web"
+    },
+    {
+      "rank": 44,
+      "title": "theme",
+      "url": "https://github.com/readthedocs/sphinx_rtd_theme",
+      "display_url": "github.com",
+      "snippet": "aria2 - The ultra fast download utility View page source aria2 - The ultra fast download utility¶ Disclaimer¶ This program comes with no warranty. You must use this program at your own risk. Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent",
+      "type": "web"
+    },
+    {
+      "rank": 45,
+      "title": "Read the Docs",
+      "url": "https://readthedocs.org/",
+      "display_url": "readthedocs.org",
+      "snippet": "aria2 - The ultra fast download utility View page source aria2 - The ultra fast download utility¶ Disclaimer¶ This program comes with no warranty. You must use this program at your own risk. Introduction¶ aria2 is a utility for downloading files. The supported protocols are HTTP(S), FTP, SFTP, BitTorrent, and Metalink. aria2 can download a file from multiple sources/protocols and tries to utilize your maximum download bandwidth. It supports downloading a file from HTTP(S)/FTP/SFTP and BitTorrent",
+      "type": "web"
+    }
+  ],
+  "source_url": "https://aria2.github.io/manual/en/html/README.html",
+  "serp": "none",
+  "count": 45
+}

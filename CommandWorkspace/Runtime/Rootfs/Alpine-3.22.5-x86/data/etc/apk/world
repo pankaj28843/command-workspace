@@ -1,0 +1,13 @@
+alpine-baselayout
+alpine-keys
+alpine-release
+apk-tools
+aria2
+bash
+busybox
+ffmpeg
+libc-utils
+py3-pip
+python3
+vim
+zsh

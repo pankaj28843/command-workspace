@@ -1,0 +1,145 @@
+{
+  "results": [
+    {
+      "rank": 1,
+      "title": "Official Aria2 Documentation",
+      "url": "https://aria2.github.io/manual/en/html/aria2c.html",
+      "display_url": "aria2.github.io",
+      "snippet": "Aria2 reads global settings from aria2.conf. Key options include continue=true to resume partial downloads, file-allocation (prealloc, falloc, trunc, or none) to reserve disk space, and ca-certificate to specify a custom PEM file for secure HTTPS/SSL verification. Refer to the Official Aria2 Documentation for full details. aria2 +5",
+      "type": "web"
+    },
+    {
+      "rank": 2,
+      "title": "Calomel.org (+1) – View related links",
+      "url": "https://calomel.org/aria2.html",
+      "display_url": "calomel.org",
+      "snippet": "Syntax in file: option=value (no leading dashes). Calomel.org +1",
+      "type": "web"
+    },
+    {
+      "rank": 3,
+      "title": "aria2 - ArchWiki. Opens in new tab.",
+      "url": "https://wiki.archlinux.org/title/Aria2",
+      "display_url": "wiki.archlinux.org",
+      "snippet": "ArchWikiaria2 - ArchWiki4 Aug 2026 — aria2 looks at $XDG_CONFIG_HOME/aria2/aria2.conf for a set of global configuration options by default. This behavior can be modifi...",
+      "type": "web"
+    },
+    {
+      "rank": 4,
+      "title": "aria2c - The ultra fast download utility - Ubuntu Manpages. Opens in new tab.",
+      "url": "https://manpages.ubuntu.com/manpages/focal/man1/aria2c.1.html",
+      "display_url": "manpages.ubuntu.com",
+      "snippet": "Ubuntu Manpagesaria2c - The ultra fast download utility - Ubuntu ManpagesThe file name of the log file. If - is specified, log is written to stdout. If empty string(\"\") is specified, or this option is om...",
+      "type": "web"
+    },
+    {
+      "rank": 5,
+      "title": "Aria2c Configuration Best Practices - GitHub Gist. Opens in new tab.",
+      "url": "https://gist.github.com/ifyour/2be0055adbaea83881aacaab905afd43",
+      "display_url": "gist.github.com",
+      "snippet": "GitHubAria2c Configuration Best Practices - GitHub Gist3 Dec 2023 — aria2.conf. ## Disk Settings ##. dir = ${HOME}/Downloads. daemon = false. enable-mmap = true. disk-cache = 64M. file-allocation = ...",
+      "type": "web"
+    },
+    {
+      "rank": 6,
+      "title": "The ultra fast download utility — aria2 1.37.0 documentation. Opens in new tab.",
+      "url": "https://aria2.github.io/manual/en/html/README.html",
+      "display_url": "aria2.github.io",
+      "snippet": "aria2The ultra fast download utility — aria2 1.37.0 documentationIn such a case, you can specify the CA bundle file using aria2's --ca-certificate option. If you don't have the CA bundle file ins...",
+      "type": "web"
+    },
+    {
+      "rank": 7,
+      "title": "aria2.conf - freebsd-dotfiles-xps - GitHub. Opens in new tab.",
+      "url": "https://github.com/NapoleonWils0n/freebsd-dotfiles-xps/blob/master/.config/aria2/aria2.conf",
+      "display_url": "github.com",
+      "snippet": "github.comaria2.conf - freebsd-dotfiles-xps - GitHubWhen running aria2 on FreeBSD with ZFS, disable disk-cache due to ZFS's use. # of Adaptive Replacement Cache (ARC). ZFS can also t...",
+      "type": "web"
+    },
+    {
+      "rank": 8,
+      "title": "aria2c(1) - Arch manual pages Arch manual pages https://man.archlinux.org › man › extra › aria2 › aria2c....",
+      "url": "https://man.archlinux.org/man/extra/aria2/aria2c.1.en",
+      "display_url": "man.archlinux.org",
+      "snippet": "aria2c(1) - Arch manual pages Arch manual pages https://man.archlinux.org › man › extra › aria2 › aria2c....",
+      "type": "web"
+    },
+    {
+      "rank": 9,
+      "title": "man page aria2c section 1 manpagez http://www.manpagez.com › aria2c › aria2c-1.1.2.php",
+      "url": "http://www.manpagez.com/man/1/aria2c/aria2c-1.1.2.php",
+      "display_url": "manpagez.com",
+      "snippet": "man page aria2c section 1 manpagez http://www.manpagez.com › aria2c › aria2c-1.1.2.php",
+      "type": "web"
+    },
+    {
+      "rank": 10,
+      "title": "Read more",
+      "url": "https://gist.github.com/ifyour/2be0055adbaea83881aacaab905afd43#:~:text=aria2.conf,%23%23%20Download%20Settings%20%23%23",
+      "display_url": "gist.github.com",
+      "snippet": "aria2.conf. ## Disk Settings ##. dir = ${HOME}/Downloads. daemon = false. enable-mmap = true. disk-cache = 64M. file-allocation = none. ## Download Settings ...Read more",
+      "type": "web"
+    },
+    {
+      "rank": 11,
+      "title": "Read more",
+      "url": "https://wiki.archlinux.org/title/Aria2#:~:text=aria2%20looks%20at%20%24XDG_CONFIG_HOME%2Faria2%2Faria2.conf%20for,modified%20with%20the%20%2D%2Dconf%2Dpath%20switch%3A",
+      "display_url": "wiki.archlinux.org",
+      "snippet": "aria2 looks at $XDG_CONFIG_HOME/aria2/aria2.conf for a set of global configuration options by default. This behavior can be modified with the --conf-path ...Read more",
+      "type": "web"
+    },
+    {
+      "rank": 12,
+      "title": "Aria2 - UFIT-RC Documentation - University of FloridaUFIT-RC Documentation - University of Floridahttps://docs.rc.ufl.edu › software › apps › aria2",
+      "url": "https://docs.rc.ufl.edu/software/apps/aria2/#:~:text=aria2%20is%20a%20utility%20for,utilize%20your%20maximum%20download%20bandwidth.",
+      "display_url": "docs.rc.ufl.edu",
+      "snippet": "Aria2 - UFIT-RC Documentation - University of FloridaUFIT-RC Documentation - University of Floridahttps://docs.rc.ufl.edu › software › apps › aria2UFIT-RC Documentation - University of Floridahttps://docs.rc.ufl.edu › software › apps › aria2",
+      "type": "web"
+    },
+    {
+      "rank": 13,
+      "title": "aria2github.iohttps://aria2.github.io",
+      "url": "https://aria2.github.io/#:~:text=This%20program%20is%20free%20software,your%20option)%20any%20later%20version.",
+      "display_url": "aria2.github.io",
+      "snippet": "aria2github.iohttps://aria2.github.iogithub.iohttps://aria2.github.io",
+      "type": "web"
+    },
+    {
+      "rank": 14,
+      "title": "How to Manage and Speed-up Your Large File Downloads ... nixsanctuary.com https://nixsanctuary.com › how-to-manage-and-speed-u...",
+      "url": "https://nixsanctuary.com/how-to-manage-and-speed-up-your-large-file-downloads-with-aria2/",
+      "display_url": "nixsanctuary.com",
+      "snippet": "How to Manage and Speed-up Your Large File Downloads ... nixsanctuary.com https://nixsanctuary.com › how-to-manage-and-speed-u...",
+      "type": "web"
+    },
+    {
+      "rank": 15,
+      "title": "Read more",
+      "url": "https://nixsanctuary.com/how-to-manage-and-speed-up-your-large-file-downloads-with-aria2/#:~:text=In%20this%20tutorial%2C%20you%20will,many%20files%20over%20different%20protocols.",
+      "display_url": "nixsanctuary.com",
+      "snippet": "15 Jan 2025 — In this tutorial, you will learn how to use Aria2 to handle multiple downloads with many files over different protocols.Read more",
+      "date_text": "15 Jan 2025",
+      "type": "web"
+    },
+    {
+      "rank": 16,
+      "title": "man page aria2c section 1 manpagez https://www.manpagez.com › aria2c › aria2c-1.5.0.php",
+      "url": "https://www.manpagez.com/man/1/aria2c/aria2c-1.5.0.php",
+      "display_url": "manpagez.com",
+      "snippet": "man page aria2c section 1 manpagez https://www.manpagez.com › aria2c › aria2c-1.5.0.php",
+      "type": "web"
+    },
+    {
+      "rank": 17,
+      "title": "Read more",
+      "url": "https://www.manpagez.com/man/1/aria2c/aria2c-1.5.0.php#:~:text=The%20certificate%20file%20must%20be,can%20contain%20multiple%20CA%20certificates.\u0026text=aria2.conf%20By%20default%2C%20aria2%20parses,configuration%20file%20using%20%2D%2Dconf%2Dpath%20option.",
+      "display_url": "manpagez.com",
+      "snippet": "The certificate file must be in PEM format and can contain multiple CA certificates. ... aria2/aria2.conf as a configuraiton file. You can specify the path to ...Read more",
+      "type": "web"
+    }
+  ],
+  "query": "aria2 official manual aria2.conf continue file-allocation ca-certificate",
+  "source_url": "https://www.google.com/search?q=aria2+official+manual+aria2.conf+continue+file-allocation+ca-certificate\u0026safe=active",
+  "serp": "google",
+  "count": 17
+}

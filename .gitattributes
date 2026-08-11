@@ -1,0 +1,3 @@
+CommandWorkspace/Runtime/Rootfs/** -text linguist-vendored
+CommandWorkspace/Runtime/Vendor/** -text linguist-vendored
+CommandWorkspace/Resources/ManagedGuestTools/python-tools/** -text linguist-vendored

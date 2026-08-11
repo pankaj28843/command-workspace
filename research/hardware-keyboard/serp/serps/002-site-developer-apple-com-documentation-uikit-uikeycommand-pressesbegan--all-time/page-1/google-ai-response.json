@@ -1,0 +1,15 @@
+{
+  "full_text": "",
+  "google_ai": {
+    "requested_mode": "auto",
+    "mode": "overview",
+    "status": "not_present",
+    "heading": "AI Overview",
+    "text_length": 0,
+    "source_count": 0,
+    "artifacts": {
+      "json": "research/hardware-keyboard/serp/serps/002-site-developer-apple-com-documentation-uikit-uikeycommand-pressesbegan--all-time/page-1/google-ai-response.json",
+      "markdown": "research/hardware-keyboard/serp/serps/002-site-developer-apple-com-documentation-uikit-uikeycommand-pressesbegan--all-time/page-1/google-ai-response.md"
+    }
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "results": [
+    {
+      "rank": 1,
+      "title": "https://github.com/",
+      "url": "https://github.com/",
+      "display_url": "github.com",
+      "type": "web"
+    },
+    {
+      "rank": 2,
+      "title": "aria2",
+      "url": "https://github.com/aria2",
+      "display_url": "github.com",
+      "snippet": "aria2",
+      "type": "web"
+    },
+    {
+      "rank": 3,
+      "title": "aria2",
+      "url": "https://github.com/aria2/aria2",
+      "display_url": "github.com",
+      "snippet": "aria2",
+      "type": "web"
+    },
+    {
+      "rank": 4,
+      "title": "https://github.com/copilot",
+      "url": "https://github.com/copilot",
+      "display_url": "github.com",
+      "type": "web"
+    },
+    {
+      "rank": 5,
+      "title": "https://github.com/issues",
+      "url": "https://github.com/issues",
+      "display_url": "github.com",
+      "type": "web"
+    },
+    {
+      "rank": 6,
+      "title": "https://github.com/pulls",
+      "url": "https://github.com/pulls",
+      "display_url": "github.com",
+      "type": "web"
+    },
+    {
+      "rank": 7,
+      "title": "https://github.com/repos",
+      "url": "https://github.com/repos",
+      "display_url": "github.com",
+      "type": "web"
+    },
+    {
+      "rank": 8,
+      "title": "https://github.com/notifications",
+      "url": "https://github.com/notifications",
+      "display_url": "github.com",
+      "type": "web"
+    },
+    {
+      "rank": 9,
+      "title": "Issues 1.1k (1.1k)",
+      "url": "https://github.com/aria2/aria2/issues",
+      "display_url": "github.com",
+      "snippet": "Issues 1.1k (1.1k)",
+      "type": "web"
+    },
+    {
+      "rank": 10,
+      "title": "Pull requests 62 (62)",
+      "url": "https://github.com/aria2/aria2/pulls",
+      "display_url": "github.com",
+      "snippet": "Pull requests 62 (62)",
+      "type": "web"
+    },
+    {
+      "rank": 11,
+      "title": "Agents",
+      "url": "https://github.com/aria2/aria2/agents?author=pankaj28843",
+      "display_url": "github.com",
+      "snippet": "Agents",
+      "type": "web"
+    },
+    {
+      "rank": 12,
+      "title": "Discussions",
+      "url": "https://github.com/aria2/aria2/discussions",
+      "display_url": "github.com",
+      "snippet": "Discussions",
+      "type": "web"
+    },
+    {
+      "rank": 13,
+      "title": "Actions",
+      "url": "https://github.com/aria2/aria2/actions",
+      "display_url": "github.com",
+      "snippet": "Actions",
+      "type": "web"
+    },
+    {
+      "rank": 14,
+      "title": "Projects",
+      "url": "https://github.com/aria2/aria2/projects",
+      "display_url": "github.com",
+      "snippet": "Projects",
+      "type": "web"
+    },
+    {
+      "rank": 15,
+      "title": "Wiki",
+      "url": "https://github.com/aria2/aria2/wiki",
+      "display_url": "github.com",
+      "snippet": "Wiki",
+      "type": "web"
+    },
+    {
+      "rank": 16,
+      "title": "Security and quality",
+      "url": "https://github.com/aria2/aria2/security",
+      "display_url": "github.com",
+      "snippet": "Security and quality",
+      "type": "web"
+    },
+    {
+      "rank": 17,
+      "title": "Insights",
+      "url": "https://github.com/aria2/aria2/pulse",
+      "display_url": "github.com",
+      "snippet": "Insights",
+      "type": "web"
+    },
+    {
+      "rank": 18,
+      "title": "Releases",
+      "url": "https://github.com/aria2/aria2/releases",
+      "display_url": "github.com",
+      "snippet": "Releases",
+      "type": "web"
+    },
+    {
+      "rank": 19,
+      "title": "release-1.37.0",
+      "url": "https://github.com/aria2/aria2/releases/tag/release-1.37.0",
+      "display_url": "github.com",
+      "snippet": "release-1.37.0",
+      "type": "web"
+    },
+    {
+      "rank": 20,
+      "title": "Latest",
+      "url": "https://github.com/aria2/aria2/releases/latest",
+      "display_url": "github.com",
+      "snippet": "aria2 1.37.0 Latest",
+      "type": "web"
+    },
+    {
+      "rank": 21,
+      "title": "View all tags",
+      "url": "https://github.com/aria2/aria2/tags",
+      "display_url": "github.com",
+      "snippet": "View all tags",
+      "type": "web"
+    },
+    {
+      "rank": 22,
+      "title": "tatsuhiro-t",
+      "url": "https://github.com/tatsuhiro-t",
+      "display_url": "github.com",
+      "snippet": "tatsuhiro-t released this",
+      "type": "web"
+    },
+    {
+      "rank": 23,
+      "title": "42 commits",
+      "url": "https://github.com/aria2/aria2/compare/release-1.37.0...master",
+      "display_url": "github.com",
+      "snippet": "· 42 commits to master since this release",
+      "type": "web"
+    },
+    {
+      "rank": 24,
+      "title": "release-1.37.0",
+      "url": "https://github.com/aria2/aria2/tree/release-1.37.0",
+      "display_url": "github.com",
+      "snippet": "release-1.37.0",
+      "type": "web"
+    },
+    {
+      "rank": 25,
+      "title": "Learn about vigilant mode",
+      "url": "https://docs.github.com/github/authenticating-to-github/displaying-verification-statuses-for-all-of-your-commits",
+      "display_url": "docs.github.com",
+      "type": "web"
+    },
+    {
+      "rank": 26,
+      "title": "02f2d0d",
+      "url": "https://github.com/aria2/aria2/commit/02f2d0d8472b3c38c29b4dba8c75ebd5fdd2899a",
+      "display_url": "github.com",
+      "snippet": "02f2d0d",
+      "type": "web"
+    },
+    {
+      "rank": 27,
+      "title": "@richardnias",
+      "url": "https://github.com/richardnias",
+      "display_url": "github.com",
+      "snippet": "Fix header in --http-accept-gzip documentation by @richardnias in #1824",
+      "type": "web"
+    },
+    {
+      "rank": 28,
+      "title": "#1824",
+      "url": "https://github.com/aria2/aria2/pull/1824",
+      "display_url": "github.com",
+      "snippet": "Fix header in --http-accept-gzip documentation by @richardnias in #1824",
+      "type": "web"
+    },
+    {
+      "rank": 29,
+      "title": "@h3xx",
+      "url": "https://github.com/h3xx",
+      "display_url": "github.com",
+      "snippet": "Fix typo in documentation, --help text by @h3xx in #1877",
+      "type": "web"
+    },
+    {
+      "rank": 30,
+      "title": "#1877",
+      "url": "https://github.com/aria2/aria2/pull/1877",
+      "display_url": "github.com",
+      "snippet": "Fix typo in documentation, --help text by @h3xx in #1877",
+      "type": "web"
+    },
+    {
+      "rank": 31,
+      "title": "@ITriskTI",
+      "url": "https://github.com/ITriskTI",
+      "display_url": "github.com",
+      "snippet": "Update aria2c.rst by @ITriskTI in #1902",
+      "type": "web"
+    },
+    {
+      "rank": 32,
+      "title": "#1902",
+      "url": "https://github.com/aria2/aria2/pull/1902",
+      "display_url": "github.com",
+      "snippet": "Update aria2c.rst by @ITriskTI in #1902",
+      "type": "web"
+    },
+    {
+      "rank": 33,
+      "title": "#1905",
+      "url": "https://github.com/aria2/aria2/pull/1905",
+      "display_url": "github.com",
+      "snippet": "Allow empty dist name in bencode which is needed for hybrid torrent by @tatsuhiro-t in #1905",
+      "type": "web"
+    },
+    {
+      "rank": 34,
+      "title": "#1907",
+      "url": "https://github.com/aria2/aria2/pull/1907",
+      "display_url": "github.com",
+      "snippet": "Better entropy for getRandomBytes by @tatsuhiro-t in #1907",
+      "type": "web"
+    },
+    {
+      "rank": 35,
+      "title": "#1924",
+      "url": "https://github.com/aria2/aria2/pull/1924",
+      "display_url": "github.com",
+      "snippet": "Deal with missing nproc on macos by @tatsuhiro-t in #1924",
+      "type": "web"
+    },
+    {
+      "rank": 36,
+      "title": "#1923",
+      "url": "https://github.com/aria2/aria2/pull/1923",
+      "display_url": "github.com",
+      "snippet": "Bump actions by @tatsuhiro-t in #1923",
+      "type": "web"
+    },
+    {
+      "rank": 37,
+      "title": "#1929",
+      "url": "https://github.com/aria2/aria2/pull/1929",
+      "display_url": "github.com",
+      "snippet": "Bump workflow ubuntu by @tatsuhiro-t in #1929",
+      "type": "web"
+    },
+    {
+      "rank": 38,
+      "title": "@hmartinez82",
+      "url": "https://github.com/hmartinez82",
+      "display_url": "github.com",
+      "snippet": "Add missing include to WinTLSSession.h by @hmartinez82 in #1943",
+      "type": "web"
+    },
+    {
+      "rank": 39,
+      "title": "#1943",
+      "url": "https://github.com/aria2/aria2/pull/1943",
+      "display_url": "github.com",
+      "snippet": "Add missing include to WinTLSSession.h by @hmartinez82 in #1943",
+      "type": "web"
+    },
+    {
+      "rank": 40,
+      "title": "@himikof",
+      "url": "https://github.com/himikof",
+      "display_url": "github.com",
+      "snippet": "Fix undefined behavior/crash in GZipEncoder by @himikof in #1970",
+      "type": "web"
+    },
+    {
+      "rank": 41,
+      "title": "#1970",
+      "url": "https://github.com/aria2/aria2/pull/1970",
+      "display_url": "github.com",
+      "snippet": "Fix undefined behavior/crash in GZipEncoder by @himikof in #1970",
+      "type": "web"
+    },
+    {
+      "rank": 42,
+      "title": "#1969",
+      "url": "https://github.com/aria2/aria2/pull/1969",
+      "display_url": "github.com",
+      "snippet": "Fix Metalink4 parsing with foreign namespaces by @himikof in #1969",
+      "type": "web"
+    },
+    {
+      "rank": 43,
+      "title": "@yixinBC",
+      "url": "https://github.com/yixinBC",
+      "display_url": "github.com",
+      "snippet": "fix wrong dht.dat binary file structure in docs by @yixinBC in #2068",
+      "type": "web"
+    },
+    {
+      "rank": 44,
+      "title": "#2068",
+      "url": "https://github.com/aria2/aria2/pull/2068",
+      "display_url": "github.com",
+      "snippet": "fix wrong dht.dat binary file structure in docs by @yixinBC in #2068",
+      "type": "web"
+    },
+    {
+      "rank": 45,
+      "title": "@kelson42",
+      "url": "https://github.com/kelson42",
+      "display_url": "github.com",
+      "snippet": "Increase ByteArrayDiskWriter maximum size by @kelson42 in #1893",
+      "type": "web"
+    },
+    {
+      "rank": 46,
+      "title": "#1893",
+      "url": "https://github.com/aria2/aria2/pull/1893",
+      "display_url": "github.com",
+      "snippet": "Increase ByteArrayDiskWriter maximum size by @kelson42 in #1893",
+      "type": "web"
+    },
+    {
+      "rank": 47,
+      "title": "@nkh0472",
+      "url": "https://github.com/nkh0472",
+      "display_url": "github.com",
+      "snippet": "Minor grammar improvements by @nkh0472 in #1804",
+      "type": "web"
+    },
+    {
+      "rank": 48,
+      "title": "#1804",
+      "url": "https://github.com/aria2/aria2/pull/1804",
+      "display_url": "github.com",
+      "snippet": "Minor grammar improvements by @nkh0472 in #1804",
+      "type": "web"
+    },
+    {
+      "rank": 49,
+      "title": "#2088",
+      "url": "https://github.com/aria2/aria2/pull/2088",
+      "display_url": "github.com",
+      "snippet": "Fix static link failure against libssh2 by @tatsuhiro-t in #2088",
+      "type": "web"
+    },
+    {
+      "rank": 50,
+      "title": "#2089",
+      "url": "https://github.com/aria2/aria2/pull/2089",
+      "display_url": "github.com",
+      "snippet": "Update Dockerfile.mingw by @tatsuhiro-t in #2089",
+      "type": "web"
+    },
+    {
+      "rank": 51,
+      "title": "#2091",
+      "url": "https://github.com/aria2/aria2/pull/2091",
+      "display_url": "github.com",
+      "snippet": "Prefer random number generator from crypto libraries by @tatsuhiro-t in #2091",
+      "type": "web"
+    },
+    {
+      "rank": 52,
+      "title": "@FH0",
+      "url": "https://github.com/FH0",
+      "display_url": "github.com",
+      "snippet": "android(ndk r23) has timegm by @FH0 in #1822",
+      "type": "web"
+    },
+    {
+      "rank": 53,
+      "title": "#1822",
+      "url": "https://github.com/aria2/aria2/pull/1822",
+      "display_url": "github.com",
+      "snippet": "android(ndk r23) has timegm by @FH0 in #1822",
+      "type": "web"
+    },
+    {
+      "rank": 54,
+      "title": "#2092",
+      "url": "https://github.com/aria2/aria2/pull/2092",
+      "display_url": "github.com",
+      "snippet": "Add Dockerfile.android by @tatsuhiro-t in #2092",
+      "type": "web"
+    },
+    {
+      "rank": 55,
+      "title": "#2093",
+      "url": "https://github.com/aria2/aria2/pull/2093",
+      "display_url": "github.com",
+      "snippet": "Remove deprecated std::unary_function and std::binary_function by @tatsuhiro-t in #2093",
+      "type": "web"
+    },
+    {
+      "rank": 56,
+      "title": "#2094",
+      "url": "https://github.com/aria2/aria2/pull/2094",
+      "display_url": "github.com",
+      "snippet": "Update wslay by @tatsuhiro-t in #2094",
+      "type": "web"
+    },
+    {
+      "rank": 57,
+      "title": "#2095",
+      "url": "https://github.com/aria2/aria2/pull/2095",
+      "display_url": "github.com",
+      "snippet": "Fix test errors with ubsan by @tatsuhiro-t in #2095",
+      "type": "web"
+    },
+    {
+      "rank": 58,
+      "title": "#2096",
+      "url": "https://github.com/aria2/aria2/pull/2096",
+      "display_url": "github.com",
+      "snippet": "ci: Build with gnutls by @tatsuhiro-t in #2096",
+      "type": "web"
+    },
+    {
+      "rank": 59,
+      "title": "#2097",
+      "url": "https://github.com/aria2/aria2/pull/2097",
+      "display_url": "github.com",
+      "snippet": "ci: Build mingw image by @tatsuhiro-t in #2097",
+      "type": "web"
+    },
+    {
+      "rank": 60,
+      "title": "#2098",
+      "url": "https://github.com/aria2/aria2/pull/2098",
+      "display_url": "github.com",
+      "snippet": "Revert \"ci: Build mingw image\" by @tatsuhiro-t in #2098",
+      "type": "web"
+    },
+    {
+      "rank": 61,
+      "title": "#2099",
+      "url": "https://github.com/aria2/aria2/pull/2099",
+      "display_url": "github.com",
+      "snippet": "Fix overflow by @tatsuhiro-t in #2099",
+      "type": "web"
+    },
+    {
+      "rank": 62,
+      "title": "#2100",
+      "url": "https://github.com/aria2/aria2/pull/2100",
+      "display_url": "github.com",
+      "snippet": "Make releases with docker by @tatsuhiro-t in #2100",
+      "type": "web"
+    },
+    {
+      "rank": 63,
+      "title": "#2101",
+      "url": "https://github.com/aria2/aria2/pull/2101",
+      "display_url": "github.com",
+      "snippet": "Dockerfile.mingw: Parallel build by @tatsuhiro-t in #2101",
+      "type": "web"
+    },
+    {
+      "rank": 64,
+      "title": "#2102",
+      "url": "https://github.com/aria2/aria2/pull/2102",
+      "display_url": "github.com",
+      "snippet": "Dockerfile.android: Add dpkg-dev for dpkg-architecture by @tatsuhiro-t in #2102",
+      "type": "web"
+    },
+    {
+      "rank": 65,
+      "title": "#2103",
+      "url": "https://github.com/aria2/aria2/pull/2103",
+      "display_url": "github.com",
+      "snippet": "Dockerfile.mingw: Remove deprecated libssh2 configure flags by @tatsuhiro-t in #2103",
+      "type": "web"
+    },
+    {
+      "rank": 66,
+      "title": "#2104",
+      "url": "https://github.com/aria2/aria2/pull/2104",
+      "display_url": "github.com",
+      "snippet": "Dockerfile.mingw: Update how to get aria2c.exe from a container by @tatsuhiro-t in #2104",
+      "type": "web"
+    },
+    {
+      "rank": 67,
+      "title": "#2105",
+      "url": "https://github.com/aria2/aria2/pull/2105",
+      "display_url": "github.com",
+      "snippet": "Update sphinx_rtd_theme by @tatsuhiro-t in #2105",
+      "type": "web"
+    },
+    {
+      "rank": 68,
+      "title": "#2106",
+      "url": "https://github.com/aria2/aria2/pull/2106",
+      "display_url": "github.com",
+      "snippet": "Static check fix by @tatsuhiro-t in #2106",
+      "type": "web"
+    },
+    {
+      "rank": 69,
+      "title": "#2107",
+      "url": "https://github.com/aria2/aria2/pull/2107",
+      "display_url": "github.com",
+      "snippet": "Do not close stdout and stderr by @tatsuhiro-t in #2107",
+      "type": "web"
+    },
+    {
+      "rank": 70,
+      "title": "#2108",
+      "url": "https://github.com/aria2/aria2/pull/2108",
+      "display_url": "github.com",
+      "snippet": "Avoid non-nil argument errors by @tatsuhiro-t in #2108",
+      "type": "web"
+    },
+    {
+      "rank": 71,
+      "title": "@egorenar",
+      "url": "https://github.com/egorenar",
+      "display_url": "github.com",
+      "snippet": "Logger: Fix format string overflow in writeHeader() by @egorenar in #2117",
+      "type": "web"
+    },
+    {
+      "rank": 72,
+      "title": "#2117",
+      "url": "https://github.com/aria2/aria2/pull/2117",
+      "display_url": "github.com",
+      "snippet": "Logger: Fix format string overflow in writeHeader() by @egorenar in #2117",
+      "type": "web"
+    },
+    {
+      "rank": 73,
+      "title": "#2125",
+      "url": "https://github.com/aria2/aria2/pull/2125",
+      "display_url": "github.com",
+      "snippet": "ci: Bump gcc and clang by @tatsuhiro-t in #2125",
+      "type": "web"
+    },
+    {
+      "rank": 74,
+      "title": "#2126",
+      "url": "https://github.com/aria2/aria2/pull/2126",
+      "display_url": "github.com",
+      "snippet": "Do not require strict C++ mode and update ax_cxx_compile_stdcxx.m4 by @tatsuhiro-t in #2126",
+      "type": "web"
+    },
+    {
+      "rank": 75,
+      "title": "#2127",
+      "url": "https://github.com/aria2/aria2/pull/2127",
+      "display_url": "github.com",
+      "snippet": "Cap infoHashLength in .aria2 file by @tatsuhiro-t in #2127",
+      "type": "web"
+    },
+    {
+      "rank": 76,
+      "title": "#2129",
+      "url": "https://github.com/aria2/aria2/pull/2129",
+      "display_url": "github.com",
+      "snippet": "Fix non bt build error by @tatsuhiro-t in #2129",
+      "type": "web"
+    },
+    {
+      "rank": 77,
+      "title": "#1982",
+      "url": "https://github.com/aria2/aria2/pull/1982",
+      "display_url": "github.com",
+      "snippet": "Various documenation fixes and rewords by @h3xx in #1982",
+      "type": "web"
+    },
+    {
+      "rank": 78,
+      "title": "#1983",
+      "url": "https://github.com/aria2/aria2/pull/1983",
+      "display_url": "github.com",
+      "snippet": "Change 'meta data' to 'metadata' by @h3xx in #1983",
+      "type": "web"
+    },
+    {
+      "rank": 79,
+      "title": "#2132",
+      "url": "https://github.com/aria2/aria2/pull/2132",
+      "display_url": "github.com",
+      "snippet": "Dockerfile: Bump c-ares to 1.21.0 by @tatsuhiro-t in #2132",
+      "type": "web"
+    },
+    {
+      "rank": 80,
+      "title": "#2135",
+      "url": "https://github.com/aria2/aria2/pull/2135",
+      "display_url": "github.com",
+      "snippet": "Dockerfile.mingw: Downgrade c-ares to 1.19.1 by @tatsuhiro-t in #2135",
+      "type": "web"
+    },
+    {
+      "rank": 81,
+      "title": "release-1.36.0...release-1.37.0",
+      "url": "https://github.com/aria2/aria2/compare/release-1.36.0...release-1.37.0",
+      "display_url": "github.com",
+      "snippet": "What's Changed Fix header in --http-accept-gzip documentation by @richardnias in #1824 Fix typo in documentation, --help text by @h3xx in #1877 Update aria2c.rst by @ITriskTI in #1902 Allow empty dist name in bencode which is needed for hybrid torrent by @tatsuhiro-t in #1905 Better entropy for getRandomBytes by @tatsuhiro-t in #1907 Deal with missing nproc on macos by @tatsuhiro-t in #1924 Bump actions by @tatsuhiro-t in #1923 Bump workflow ubuntu by @tatsuhiro-t in #1929 Add missing include to",
+      "type": "web"
+    },
+    {
+      "rank": 82,
+      "title": "Join discussion",
+      "url": "https://github.com/aria2/aria2/discussions/2136",
+      "display_url": "github.com",
+      "snippet": "8 Join discussion",
+      "type": "web"
+    },
+    {
+      "rank": 83,
+      "title": "Terms",
+      "url": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+      "display_url": "docs.github.com",
+      "snippet": "Terms",
+      "type": "web"
+    },
+    {
+      "rank": 84,
+      "title": "Privacy",
+      "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+      "display_url": "docs.github.com",
+      "snippet": "Privacy",
+      "type": "web"
+    },
+    {
+      "rank": 85,
+      "title": "Security",
+      "url": "https://github.com/security",
+      "display_url": "github.com",
+      "snippet": "Security",
+      "type": "web"
+    },
+    {
+      "rank": 86,
+      "title": "Status",
+      "url": "https://www.githubstatus.com/",
+      "display_url": "githubstatus.com",
+      "snippet": "Status",
+      "type": "web"
+    },
+    {
+      "rank": 87,
+      "title": "Community",
+      "url": "https://github.community/",
+      "display_url": "github.community",
+      "snippet": "Community",
+      "type": "web"
+    },
+    {
+      "rank": 88,
+      "title": "Docs",
+      "url": "https://docs.github.com/",
+      "display_url": "docs.github.com",
+      "snippet": "Docs",
+      "type": "web"
+    },
+    {
+      "rank": 89,
+      "title": "Contact",
+      "url": "https://support.github.com/?tags=dotcom-footer",
+      "display_url": "support.github.com",
+      "snippet": "Contact",
+      "type": "web"
+    }
+  ],
+  "source_url": "https://github.com/aria2/aria2/releases/tag/release-1.37.0",
+  "serp": "none",
+  "count": 89
+}

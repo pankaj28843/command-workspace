@@ -1,0 +1,3 @@
+https://aria2.github.io/manual/en/html/aria2c.html
+https://aria2.github.io/manual/en/html/README.html
+https://github.com/aria2/aria2/releases/latest

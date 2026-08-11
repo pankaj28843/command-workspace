@@ -1,0 +1,93 @@
+[
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 1,
+    "global_rank": 1,
+    "rank": 1,
+    "title": "onKeyPress(keys:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "source": "developer.apple.com",
+    "preview": "onKeyPress(keys:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "url": "https://developer.apple.com/documentation/swiftui/view/onkeypress(keys:phases:action:)",
+    "type": "web"
+  },
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 2,
+    "global_rank": 2,
+    "rank": 2,
+    "title": "onKeyPress(characters:phases:action:) - SwiftUI Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "source": "developer.apple.com",
+    "preview": "onKeyPress(characters:phases:action:) - SwiftUI Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "url": "https://developer.apple.com/documentation/swiftui/view/onkeypress(characters:phases:action:)",
+    "type": "web"
+  },
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 3,
+    "global_rank": 3,
+    "rank": 3,
+    "title": "onKeyPress(phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "source": "developer.apple.com",
+    "preview": "onKeyPress(phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "url": "https://developer.apple.com/documentation/swiftui/view/onkeypress(phases:action:)?changes=latest___8",
+    "type": "web"
+  },
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 5,
+    "global_rank": 5,
+    "rank": 5,
+    "title": "onKeyPress(_:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "source": "developer.apple.com",
+    "preview": "onKeyPress(_:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres...",
+    "url": "https://developer.apple.com/documentation/swiftui/view/onkeypress(_:phases:action:)?changes=_2",
+    "type": "web"
+  },
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 6,
+    "global_rank": 6,
+    "rank": 6,
+    "title": "KeyPress | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui",
+    "source": "developer.apple.com",
+    "preview": "KeyPress | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui",
+    "url": "https://developer.apple.com/documentation/swiftui/keypress",
+    "type": "web"
+  },
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 8,
+    "global_rank": 8,
+    "rank": 8,
+    "title": "Input events | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui",
+    "source": "developer.apple.com",
+    "preview": "Input events | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui",
+    "url": "https://developer.apple.com/documentation/swiftui/input-events",
+    "type": "web"
+  },
+  {
+    "serp": "google",
+    "query": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad",
+    "serp_page": 1,
+    "rank_on_page": 10,
+    "global_rank": 10,
+    "rank": 10,
+    "title": "Input and event modifiers | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui",
+    "source": "developer.apple.com",
+    "preview": "Input and event modifiers | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui",
+    "url": "https://developer.apple.com/documentation/swiftui/view-input-and-events",
+    "type": "web"
+  }
+]

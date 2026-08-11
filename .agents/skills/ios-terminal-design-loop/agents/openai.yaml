@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS Terminal Design Loop"
+  short_description: "Tested visual iterations for terminal UI"
+  default_prompt: "Use the design loop for this CommandWorkspace UI or product-state change."

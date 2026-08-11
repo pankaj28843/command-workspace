@@ -1,0 +1,60 @@
+{
+  "collector_errors": null,
+  "content": {
+    "mode": "auto",
+    "profile": "generic",
+    "planned_strategy": "legacy-html",
+    "strategy": "legacy-html",
+    "planned_representation": "rendered-html",
+    "representation": "rendered-html",
+    "representation_rewritten": false,
+    "domain_matched": false,
+    "native_attempted": false,
+    "native_succeeded": false,
+    "fallback_used": false,
+    "requested_url": "https://www.google.com/search?q=site%3Adeveloper.apple.com%2Fdocumentation%2Fswiftui+onkeypress+KeyPress+hardware+keyboard+iPad\u0026safe=active",
+    "navigation_url": "https://www.google.com/search?q=site%3Adeveloper.apple.com%2Fdocumentation%2Fswiftui+onkeypress+KeyPress+hardware+keyboard+iPad\u0026safe=active",
+    "final_url": "https://www.google.com/search?q=site%3Adeveloper.apple.com%2Fdocumentation%2Fswiftui+onkeypress+KeyPress+hardware+keyboard+iPad\u0026safe=active",
+    "root_selector": "body",
+    "representations": {}
+  },
+  "readiness": {
+    "url": "https://www.google.com/search?q=site%3Adeveloper.apple.com%2Fdocumentation%2Fswiftui+onkeypress+KeyPress+hardware+keyboard+iPad\u0026safe=active",
+    "document_ready_state": "complete",
+    "selector_matched": true,
+    "selector_match_count": 1,
+    "selected_text_length": 2304,
+    "selected_html_length": 338575,
+    "selected_word_count": 332,
+    "body_text_length": 2304,
+    "body_html_length": 338575,
+    "element_count": 1135,
+    "dom_signature": "v2|https://www.google.com/search?q=site%3Adeveloper.apple.com%2Fdocumentation%2Fswiftui+onkeypress+KeyPress+hardware+keyboard+iPad\u0026safe=active|complete|1|3b399db4|0aaf01bf",
+    "navigated_from_about_blank": true,
+    "load_seen": true,
+    "network_idle_seen": false,
+    "dom_stable_seen": true,
+    "text_stable_seen": true,
+    "html_stable_seen": true,
+    "content_stable_seen": true,
+    "content_grew_seen": true,
+    "stable_polls": 6,
+    "poll_count": 9,
+    "useful_content_seen": true,
+    "thresholds_met": true,
+    "content_settled_seen": true,
+    "settle": "3s",
+    "settled_for": "3.082859541s",
+    "outcome": "settled",
+    "capture_consistency_checked": true,
+    "capture_consistent": false
+  },
+  "suggested_commands": [
+    "cdp snapshot --target E78B25A56DB28329EEB7C42C6097B1DC --selector body --diagnose-empty --json",
+    "cdp html body --target E78B25A56DB28329EEB7C42C6097B1DC --diagnose-empty --json",
+    "cdp workflow debug-bundle --target E78B25A56DB28329EEB7C42C6097B1DC --out-dir research/hardware-keyboard/serp/serps/001-site-developer-apple-com-documentation-swiftui-onkeypress-keypress--all-time/page-1/debug-bundle --json"
+  ],
+  "warnings": [
+    "selected content changed while capture artifacts were collected"
+  ]
+}

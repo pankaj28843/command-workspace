@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "rank": 1,
+      "title": "Aria2c always save download file to root · Issue #1345 GitHub https://github.com › aria2 › aria2 › issues",
+      "url": "https://github.com/aria2/aria2/issues/1345",
+      "display_url": "github.com",
+      "snippet": "Aria2c always save download file to root · Issue #1345 GitHub https://github.com › aria2 › aria2 › issues",
+      "type": "web"
+    },
+    {
+      "rank": 2,
+      "title": "WinTLS encryption failure in version \u003e=1.18.8 · Issue #351 GitHub https://github.com › aria2 › aria2 › issues",
+      "url": "https://github.com/aria2/aria2/issues/351",
+      "display_url": "github.com",
+      "snippet": "WinTLS encryption failure in version \u003e=1.18.8 · Issue #351 GitHub https://github.com › aria2 › aria2 › issues",
+      "type": "web"
+    },
+    {
+      "rank": 3,
+      "title": "Aria2c redirects https to http · Issue #1400 GitHub https://github.com › aria2 › aria2 › issues",
+      "url": "https://github.com/aria2/aria2/issues/1400",
+      "display_url": "github.com",
+      "snippet": "Aria2c redirects https to http · Issue #1400 GitHub https://github.com › aria2 › aria2 › issues",
+      "type": "web"
+    },
+    {
+      "rank": 4,
+      "title": "Read more",
+      "url": "https://github.com/aria2/aria2/issues/1400#:~:text=aria2%20will%20resume%20download%20if,in%20help%2Fman%20page%20for%20details.",
+      "display_url": "github.com",
+      "snippet": "30 Apr 2019 — aria2 will resume download if the transfer is restarted. If there are any errors, then see the log file. See '-l' option in help/man page ...Read more",
+      "date_text": "30 Apr 2019",
+      "type": "web"
+    },
+    {
+      "rank": 5,
+      "title": "aria2 is a lightweight multi-protocol \u0026 ... GitHub https://github.com › aria2 › aria2",
+      "url": "https://github.com/aria2/aria2",
+      "display_url": "github.com",
+      "snippet": "aria2 is a lightweight multi-protocol \u0026 ... GitHub https://github.com › aria2 › aria2",
+      "type": "web"
+    },
+    {
+      "rank": 6,
+      "title": "[SocketCore.cc:1019] errorCode=1 SSL/TLS handshake ... GitHub https://github.com › aria2 › aria2 › issues",
+      "url": "https://github.com/aria2/aria2/issues/2332",
+      "display_url": "github.com",
+      "snippet": "[SocketCore.cc:1019] errorCode=1 SSL/TLS handshake ... GitHub https://github.com › aria2 › aria2 › issues",
+      "type": "web"
+    }
+  ],
+  "query": "site:github.com/aria2/aria2 releases aria2c configuration resume certificate",
+  "source_url": "https://www.google.com/search?q=site%3Agithub.com%2Faria2%2Faria2+releases+aria2c+configuration+resume+certificate\u0026safe=active",
+  "serp": "google",
+  "count": 6
+}

@@ -1,0 +1,24 @@
+{
+  "count": 2,
+  "fallback_serp": "none",
+  "google_ai": "auto",
+  "google_ai_exclusive": false,
+  "google_ai_source": "flag",
+  "navigation_delay": "30s",
+  "parallel_engines": false,
+  "per_engine_parallel": 1,
+  "queries": [
+    {
+      "query": "aria2 official manual aria2.conf continue file-allocation ca-certificate"
+    },
+    {
+      "query": "site:github.com/aria2/aria2 releases aria2c configuration resume certificate"
+    }
+  ],
+  "resolved_fallback_serp": "none",
+  "result_pages": 1,
+  "serp": "google",
+  "serps": [
+    "google"
+  ]
+}

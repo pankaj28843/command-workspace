@@ -1,0 +1,2 @@
+site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad
+site:developer.apple.com/documentation/uikit UIKeyCommand pressesBegan hardware keyboard arrow control escape

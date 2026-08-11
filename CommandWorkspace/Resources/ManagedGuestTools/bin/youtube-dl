@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+# `/opt/commandworkspace` is a read-only mount of this app-owned resource
+# directory. Only verified package generations and the activation pointer are
+# mutable, under the user's Files-backed Home.
+exec /usr/bin/python3 -I -B \
+    /opt/commandworkspace/lib/uvx-tool-runner.py \
+    --managed youtube-dl -- "$@"

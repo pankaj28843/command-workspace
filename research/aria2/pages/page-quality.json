@@ -1,0 +1,89 @@
+[
+  {
+    "artifacts": {
+      "html_json": "research/aria2/pages/001-aria2-github-io-manual-en-html-aria2c-html/html.json",
+      "links_json": "research/aria2/pages/001-aria2-github-io-manual-en-html-aria2c-html/links.json",
+      "markdown": "research/aria2/pages/001-aria2-github-io-manual-en-html-aria2c-html/page.md",
+      "visible_json": "research/aria2/pages/001-aria2-github-io-manual-en-html-aria2c-html/visible.json",
+      "visible_txt": "research/aria2/pages/001-aria2-github-io-manual-en-html-aria2c-html/visible.txt"
+    },
+    "quality": {
+      "capture_consistency_checked": true,
+      "capture_consistent": true,
+      "external_link_count": 14,
+      "html_length": 475843,
+      "markdown_word_count": 18018,
+      "passed": true,
+      "readiness_passed": true,
+      "selector_match_count": 1,
+      "snapshot_count": 1,
+      "thresholds": {
+        "min_html_chars": 64,
+        "min_markdown_words": 5,
+        "min_visible_words": 5
+      },
+      "thresholds_passed": true,
+      "visible_word_count": 17779
+    },
+    "url": "https://aria2.github.io/manual/en/html/aria2c.html",
+    "warnings": null
+  },
+  {
+    "artifacts": {
+      "html_json": "research/aria2/pages/002-aria2-github-io-manual-en-html-readme-html/html.json",
+      "links_json": "research/aria2/pages/002-aria2-github-io-manual-en-html-readme-html/links.json",
+      "markdown": "research/aria2/pages/002-aria2-github-io-manual-en-html-readme-html/page.md",
+      "visible_json": "research/aria2/pages/002-aria2-github-io-manual-en-html-readme-html/visible.json",
+      "visible_txt": "research/aria2/pages/002-aria2-github-io-manual-en-html-readme-html/visible.txt"
+    },
+    "quality": {
+      "capture_consistency_checked": true,
+      "capture_consistent": true,
+      "external_link_count": 45,
+      "html_length": 41389,
+      "markdown_word_count": 2843,
+      "passed": true,
+      "readiness_passed": true,
+      "selector_match_count": 1,
+      "snapshot_count": 1,
+      "thresholds": {
+        "min_html_chars": 64,
+        "min_markdown_words": 5,
+        "min_visible_words": 5
+      },
+      "thresholds_passed": true,
+      "visible_word_count": 2830
+    },
+    "url": "https://aria2.github.io/manual/en/html/README.html",
+    "warnings": null
+  },
+  {
+    "artifacts": {
+      "html_json": "research/aria2/pages/003-github-com-aria2-aria2-releases-latest/html.json",
+      "links_json": "research/aria2/pages/003-github-com-aria2-aria2-releases-latest/links.json",
+      "markdown": "research/aria2/pages/003-github-com-aria2-aria2-releases-latest/page.md",
+      "visible_json": "research/aria2/pages/003-github-com-aria2-aria2-releases-latest/visible.json",
+      "visible_txt": "research/aria2/pages/003-github-com-aria2-aria2-releases-latest/visible.txt"
+    },
+    "quality": {
+      "capture_consistency_checked": true,
+      "capture_consistent": true,
+      "external_link_count": 89,
+      "html_length": 149274,
+      "markdown_word_count": 911,
+      "passed": true,
+      "readiness_passed": true,
+      "selector_match_count": 1,
+      "snapshot_count": 1,
+      "thresholds": {
+        "min_html_chars": 64,
+        "min_markdown_words": 5,
+        "min_visible_words": 5
+      },
+      "thresholds_passed": true,
+      "visible_word_count": 555
+    },
+    "url": "https://github.com/aria2/aria2/releases/latest",
+    "warnings": null
+  }
+]

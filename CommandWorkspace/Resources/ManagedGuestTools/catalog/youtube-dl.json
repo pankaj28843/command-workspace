@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "runner_abi": 1,
+  "id": "youtube-dl",
+  "package": "yt-dlp",
+  "distribution": "yt-dlp",
+  "import": "yt_dlp",
+  "command": "youtube-dl",
+  "script": "/opt/commandworkspace/lib/youtube-dl.py",
+  "with": [
+    "yt-dlp-ejs",
+    "charset-normalizer"
+  ],
+  "fallback": {
+    "path": "/opt/commandworkspace/python-tools/yt-dlp/versions/2026.7.4",
+    "payload_sha256": "fc6801a6ca42f46a1bbb1b24099ef98cacc76fe42346dadd6ebd6f1039571cf2",
+    "artifacts": [
+      {
+        "package": "yt-dlp",
+        "version": "2026.7.4",
+        "filename": "yt_dlp-2026.7.4-py3-none-any.whl",
+        "sha256": "f11f2b11d5a8ac4059f9bdf29fa4407dc7c6bb00c5097e95ca22a7a9db518266"
+      },
+      {
+        "package": "yt-dlp-ejs",
+        "version": "0.8.0",
+        "filename": "yt_dlp_ejs-0.8.0-py3-none-any.whl",
+        "sha256": "79300e5fca7f937a1eeede11f0456862c1b41107ce1d726871e0207424f4bdb4"
+      },
+      {
+        "package": "charset-normalizer",
+        "version": "3.4.9",
+        "filename": "charset_normalizer-3.4.9-py3-none-any.whl",
+        "sha256": "68e5f26a1ad57ded6d1cfb85331d1c1a195314756471d97758c48498bb4dcdf5"
+      }
+    ]
+  }
+}

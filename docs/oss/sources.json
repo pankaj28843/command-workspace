@@ -1,0 +1,92 @@
+{
+  "localRoot": "~/Personal/Code/OSS",
+  "embeddedManifest": "embedded-sources.json",
+  "resolution": {
+    "upstreamUrl": "absolute URL",
+    "localRelativePath": "relative to OSS_ROOT",
+    "checkoutFile": "relative to the named checkout",
+    "repositoryFile": "relative to the Markdown file that links it"
+  },
+  "sources": [
+    {
+      "id": "ish",
+      "upstreamUrl": "https://github.com/ish-app/ish",
+      "localRelativePath": "ish",
+      "revision": "7864dd6",
+      "role": "Alpine/i386 user-mode runtime reference",
+      "reuseStatus": "selected folders are vendored with provenance; the external checkout remains inspection and refresh input only"
+    },
+    {
+      "id": "a-shell",
+      "upstreamUrl": "https://github.com/holzschu/a-Shell",
+      "localRelativePath": "a-shell",
+      "revision": "0a061446",
+      "role": "ios_system, Python, WASM, Files, and Shortcuts reference",
+      "reuseStatus": "reference only; simulator build awaits framework artifacts"
+    },
+    {
+      "id": "ios-system",
+      "upstreamUrl": "https://github.com/holzschu/ios_system",
+      "localRelativePath": "ios_system",
+      "revision": "7658fcf",
+      "role": "native ARM64 command-provider source",
+      "reuseStatus": "folder-whitelisted source is vendored and generated into isolated command frameworks"
+    },
+    {
+      "id": "python-apple-support",
+      "upstreamUrl": "https://github.com/beeware/Python-Apple-support",
+      "localRelativePath": "Python-Apple-support",
+      "revision": "0abb8a4",
+      "role": "embedded ARM64 CPython build input",
+      "reuseStatus": "build artifacts are staged into the app; the checkout is a controlled refresh input"
+    },
+    {
+      "id": "uv",
+      "upstreamUrl": "https://github.com/astral-sh/uv",
+      "localRelativePath": "uv",
+      "revision": "e39e0b2",
+      "role": "guest uv artifact source and native feasibility reference",
+      "reuseStatus": "pinned guest wheel; native iOS execution remains a falsification probe"
+    },
+    {
+      "id": "yt-dlp",
+      "upstreamUrl": "https://github.com/yt-dlp/yt-dlp",
+      "localRelativePath": "yt-dlp",
+      "revision": "fdec00e",
+      "role": "first generic pure-Python console-tool fixture",
+      "reuseStatus": "pinned guest wheel and refresh-capable native package generation"
+    },
+    {
+      "id": "certifi",
+      "upstreamUrl": "https://github.com/certifi/python-certifi",
+      "localRelativePath": "certifi",
+      "revision": "f4bc676",
+      "role": "public TLS roots for native Python tools",
+      "reuseStatus": "source and universal wheel digest are pinned in the embedded inventory"
+    },
+    {
+      "id": "vlc-ios",
+      "upstreamUrl": "https://github.com/videolan/vlc-ios",
+      "localRelativePath": "vlc-ios",
+      "revision": "12cd503",
+      "role": "simulator playback acceptance app",
+      "reuseStatus": "source-built proof input only; not linked into CommandWorkspace"
+    },
+    {
+      "id": "apk-tools",
+      "upstreamUrl": "https://github.com/alpinelinux/apk-tools",
+      "localRelativePath": "apk-tools",
+      "revision": "3174f53",
+      "role": "authoritative Alpine package-database format reference",
+      "reuseStatus": "inspection only; confirms package metadata hash and repository-commit fields"
+    },
+    {
+      "id": "termius",
+      "upstreamUrl": "https://termius.com/",
+      "localRelativePath": null,
+      "revision": null,
+      "role": "terminal interaction reference",
+      "reuseStatus": "UX inspiration only"
+    }
+  ]
+}

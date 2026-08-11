@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "ossRootEnvironment": "OSS_ROOT",
+  "components": {
+    "ish-core": {
+      "kind": "vendored-folder-whitelist",
+      "repository": "https://github.com/ish-app/ish.git",
+      "checkout": "ish",
+      "revision": "7864dd601e615d0fc09b888a93d327f458b25a1d",
+      "licenseFiles": ["LICENSE.md", "LICENSE.IOS"],
+      "vendorPath": "CommandWorkspace/Runtime/Vendor/ish-core",
+      "importPaths": [
+        "emu",
+        "asbestos",
+        "kernel",
+        "fs",
+        "util",
+        "platform",
+        "tools",
+        "vdso",
+        "debug.h",
+        "misc.h",
+        "LICENSE.md",
+        "LICENSE.IOS",
+        "README.md"
+      ],
+      "generatedInputs": ["cpu-offsets.h", "vdso/libvdso.so.elf"],
+      "makeTargets": ["oss-ish-host-build", "vendor-ish-core"]
+    },
+    "ios-system": {
+      "kind": "vendored-folder-whitelist",
+      "repository": "https://github.com/holzschu/ios_system.git",
+      "checkout": "ios_system",
+      "revision": "7658fcf551935b42d6bb5bedc9315d8f53f760c4",
+      "licenseFiles": ["LICENSE"],
+      "vendorPath": "CommandWorkspace/Runtime/Vendor/ios-system-core",
+      "catalogPath": "scripts/ios-system-native-catalog.json",
+      "makeTargets": [
+        "oss-ios-system-simulator-build",
+        "oss-ios-system-device-build",
+        "oss-ios-system-command-build",
+        "native-provider-sync"
+      ]
+    },
+    "python-apple-support": {
+      "kind": "embedded-build-artifact",
+      "repository": "https://github.com/beeware/Python-Apple-support.git",
+      "checkout": "Python-Apple-support",
+      "revision": "0abb8a4119a0bbb6489e2ee171e89a9018bde6a5",
+      "version": "3.14",
+      "licenseFiles": ["LICENSE"],
+      "artifactPaths": [
+        ".build/EmbeddedPython/Python.xcframework",
+        ".build/EmbeddedPython/python"
+      ],
+      "makeTargets": ["embedded-python-build", "embedded-python-prepare"]
+    },
+    "alpine-rootfs": {
+      "kind": "rootfs-artifact",
+      "upstream": "https://alpinelinux.org/",
+      "version": "3.22.5",
+      "architecture": "x86",
+      "archiveUrl": "https://dl-cdn.alpinelinux.org/alpine/v3.22/releases/x86/alpine-minirootfs-3.22.5-x86.tar.gz",
+      "sha256": "8331c46f3b4d0cc762a673c05ad8e8b636b6666cbacedd4d10f40c848868a0ff",
+      "cachePath": ".build/alpine/alpine-minirootfs-3.22.5-x86.tar.gz",
+      "rootfsPath": "CommandWorkspace/Runtime/Rootfs/Alpine-3.22.5-x86",
+      "repositories": [
+        "https://dl-cdn.alpinelinux.org/alpine/v3.22/main",
+        "https://dl-cdn.alpinelinux.org/alpine/v3.22/community"
+      ],
+      "packageLockPath": "docs/oss/alpine-x86-packages.json",
+      "rootfsPackages": [
+        "python3",
+        "py3-pip",
+        "ffmpeg",
+        "aria2",
+        "bash",
+        "zsh",
+        "vim",
+        "nodejs",
+        "npm"
+      ],
+      "makeTargets": ["runtime-rootfs", "runtime-bootstrap", "oss-record-guest-packages"]
+    },
+    "uv": {
+      "kind": "package-artifact",
+      "repository": "https://github.com/astral-sh/uv.git",
+      "checkout": "uv",
+      "revision": "e39e0b21b30ada262bedd577e115bd8c90630862",
+      "version": "0.12.3",
+      "package": "uv",
+      "artifact": {
+        "index": "https://pypi.org/pypi",
+        "wheelFilename": "uv-0.12.3-py3-none-musllinux_1_1_i686.whl",
+        "wheelSha256": "ba034f32abf966a101cf2434455faaf8d54dfacfff0d4b4c70d673f36e985728"
+      },
+      "licenseFiles": ["LICENSE-APACHE", "LICENSE-MIT"],
+      "delivery": "PyPI musllinux i686 wheel extracted into the Alpine rootfs",
+      "makeTargets": ["runtime-rootfs", "runtime-bootstrap"]
+    },
+    "yt-dlp": {
+      "kind": "package-artifact",
+      "repository": "https://github.com/yt-dlp/yt-dlp.git",
+      "checkout": "yt-dlp",
+      "revision": "fdec00e0bf530dc6c3cc7b1dd780e95d9ae460e9",
+      "version": "2026.7.4",
+      "package": "yt-dlp",
+      "artifact": {
+        "index": "https://pypi.org/pypi",
+        "wheelFilename": "yt_dlp-2026.7.4-py3-none-any.whl",
+        "wheelSha256": "f11f2b11d5a8ac4059f9bdf29fa4407dc7c6bb00c5097e95ca22a7a9db518266"
+      },
+      "licenseFiles": ["LICENSE"],
+      "delivery": "Verified pure-Python wheel in the app-owned read-only guest-tools mount; mutable upgrades activate atomically under Home",
+      "makeTargets": ["managed-guest-tools-refresh", "runtime-yt-dlp-proof"]
+    },
+    "certifi": {
+      "kind": "package-artifact",
+      "repository": "https://github.com/certifi/python-certifi.git",
+      "checkout": "certifi",
+      "revision": "f4bc676bc101fe2235846e37044e8c693d6cbaf4",
+      "version": "2026.7.22",
+      "package": "certifi",
+      "artifact": {
+        "index": "https://pypi.org/pypi",
+        "wheelFilename": "certifi-2026.7.22-py3-none-any.whl",
+        "wheelSha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"
+      },
+      "licenseFiles": ["LICENSE"],
+      "delivery": "PyPI pure-Python wheel installed transactionally with native Python tools that need public TLS roots",
+      "makeTargets": ["runtime-native-yt-dlp-proof", "oss-refresh-certifi"]
+    }
+  }
+}

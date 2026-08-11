@@ -1,0 +1,54 @@
+{
+  "full_text": "AI Overview\nAria2 reads global settings from aria2.conf. Key options include continue=true to resume partial downloads, file-allocation (prealloc, falloc, trunc, or none) to reserve disk space, and ca-certificate to specify a custom PEM file for secure HTTPS/SSL verification. Refer to the Official Aria2 Documentation for full details.\naria2\n+5\nConfiguration File Basics\nDefault location: $HOME/.aria2/aria2.conf or $XDG_CONFIG_HOME/aria2/aria2.conf.\nSyntax in file: option=value (no leading dashes).\nCalomel.org\n+1\nKey Settings Breakdown\ncontinue: Set to true to resume partially downloaded files automatically.\nfile-allocation: Controls how disk space is pre-allocated. Choices are falloc (fast, requires filesystem support like ext4/xfs), prealloc (fills space with zeros), trunc (shortens/creates normally), or none (no pre-allocation).\nca-certificate: Path to a custom trusted CA certificate bundle in PEM format used to verify server certificates during secure connections.\naria2\n+4\nIf you'd like, let me know:\nYour operating system (Linux, macOS, Windows)\nWhat you want to achieve with your aria2.conf setup\nI can provide a complete sample configuration file tailored to your needs.\naria2\naria2c(1) — aria2 1.37.0 documentation\nThe certificate file must be in PEM format and can contain multiple CA certificates. ... conf ), so that other user cannot see the...\nArchWiki\naria2 - ArchWiki\n4 Aug 2026 — aria2 looks at $XDG_CONFIG_HOME/aria2/aria2.conf for a set of global configuration options by default. This behavior can be modifi...\nUbuntu Manpages\naria2c - The ultra fast download utility - Ubuntu Manpages\nThe file name of the log file. If - is specified, log is written to stdout. If empty string(\"\") is specified, or this option is om...\nShow all\nAI can make mistakes, so double-check responses",
+  "google_ai": {
+    "requested_mode": "auto",
+    "mode": "overview",
+    "status": "present",
+    "heading": "AI Overview",
+    "text": "AI Overview\nAria2 reads global settings from aria2.conf. Key options include continue=true to resume partial downloads, file-allocation (prealloc, falloc, trunc, or none) to reserve disk space, and ca-certificate to specify a custom PEM file for secure HTTPS/SSL verification. Refer to the Official Aria2 Documentation for full details.\naria2\n+5\nConfiguration File Basics\nDefault location: $HOME/.aria2/aria2.conf or $XDG_CONFIG_HOME/aria2/aria2.conf.\nSyntax in file: option=value (no leading dashes).\nCalomel.org\n+1\nKey Settings Breakdown\ncontinue: Set to true to resume partially downloaded files automatically.\nfile-allocation: Controls how disk space is pre-allocated. Choices are falloc (fast, requires filesystem support like ext4/xfs), prealloc (fills space with zeros), trunc (shortens/creates normally), or none (no pre-allocation).\nca-certificate: Path to a custom trusted CA certificate bundle in PEM format used to verify server certificates during secure connections.\naria2\n+4\nIf you'd like, let me know:\nYour operating system (Linux, macOS, Windows)\nWhat you want to achieve with your aria2.conf setup\nI can provide a complete sample configuration file tailored to your needs.\naria2\naria2c(1) — aria2 1.37.0 documentation\nThe certificate file must be in PEM format and can contain multiple CA certificates. ... conf ), so that other user cannot see the...\nArchWiki\naria2 - ArchWiki\n4 Aug 2026 — aria2 looks at $XDG_CONFIG_HOME/aria2/aria2.conf for a set of global configuration options by default. This behavior can be modifi...\nUbuntu Manpages\naria2c - The ultra fast download utility - Ubuntu Manpages\nThe file name of the log file. If - is specified, log is written to stdout. If empty string(\"\") is specified, or this option is om...\nShow all\nAI can make mistakes, so double-check responses",
+    "text_length": 1808,
+    "sources": [
+      {
+        "title": "Official Aria2 Documentation",
+        "url": "https://aria2.github.io/manual/en/html/aria2c.html",
+        "source": "aria2.github.io"
+      },
+      {
+        "title": "Calomel.org (+1) – View related links",
+        "url": "https://calomel.org/aria2.html",
+        "source": "calomel.org"
+      },
+      {
+        "title": "aria2 - ArchWiki. Opens in new tab.",
+        "url": "https://wiki.archlinux.org/title/Aria2",
+        "source": "wiki.archlinux.org"
+      },
+      {
+        "title": "aria2c - The ultra fast download utility - Ubuntu Manpages. Opens in new tab.",
+        "url": "https://manpages.ubuntu.com/manpages/focal/man1/aria2c.1.html",
+        "source": "manpages.ubuntu.com"
+      },
+      {
+        "title": "Aria2c Configuration Best Practices - GitHub Gist. Opens in new tab.",
+        "url": "https://gist.github.com/ifyour/2be0055adbaea83881aacaab905afd43",
+        "source": "gist.github.com"
+      },
+      {
+        "title": "The ultra fast download utility — aria2 1.37.0 documentation. Opens in new tab.",
+        "url": "https://aria2.github.io/manual/en/html/README.html",
+        "source": "aria2.github.io"
+      },
+      {
+        "title": "aria2.conf - freebsd-dotfiles-xps - GitHub. Opens in new tab.",
+        "url": "https://github.com/NapoleonWils0n/freebsd-dotfiles-xps/blob/master/.config/aria2/aria2.conf",
+        "source": "github.com"
+      }
+    ],
+    "source_count": 7,
+    "expanded": true,
+    "artifacts": {
+      "json": "research/aria2/serp/serps/001-aria2-official-manual-aria2-conf-continue-file-allocation-ca-certificate--all-time/page-1/google-ai-response.json",
+      "markdown": "research/aria2/serp/serps/001-aria2-official-manual-aria2-conf-continue-file-allocation-ca-certificate--all-time/page-1/google-ai-response.md"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.build/
+.artifacts/
+build/
+DerivedData/
+project.generated.yml
+tmp/
+*.xcuserstate
+.DS_Store
+__pycache__/
+*.py[cod]

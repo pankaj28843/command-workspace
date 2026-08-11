@@ -1,0 +1,15 @@
+{
+  "full_text": "",
+  "google_ai": {
+    "requested_mode": "auto",
+    "mode": "overview",
+    "status": "not_present",
+    "heading": "AI Overview",
+    "text_length": 0,
+    "source_count": 0,
+    "artifacts": {
+      "json": "research/aria2/serp/serps/002-site-github-com-aria2-aria2-releases-aria2c-configuration-resume--all-time/page-1/google-ai-response.json",
+      "markdown": "research/aria2/serp/serps/002-site-github-com-aria2-aria2-releases-aria2c-configuration-resume--all-time/page-1/google-ai-response.md"
+    }
+  }
+}

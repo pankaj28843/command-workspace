@@ -1,0 +1,60 @@
+{
+  "collector_errors": null,
+  "content": {
+    "mode": "auto",
+    "profile": "generic",
+    "planned_strategy": "legacy-html",
+    "strategy": "legacy-html",
+    "planned_representation": "rendered-html",
+    "representation": "rendered-html",
+    "representation_rewritten": false,
+    "domain_matched": false,
+    "native_attempted": false,
+    "native_succeeded": false,
+    "fallback_used": false,
+    "requested_url": "https://www.google.com/search?q=site%3Agithub.com%2Faria2%2Faria2+releases+aria2c+configuration+resume+certificate\u0026safe=active",
+    "navigation_url": "https://www.google.com/search?q=site%3Agithub.com%2Faria2%2Faria2+releases+aria2c+configuration+resume+certificate\u0026safe=active",
+    "final_url": "https://www.google.com/search?q=site%3Agithub.com%2Faria2%2Faria2+releases+aria2c+configuration+resume+certificate\u0026safe=active",
+    "root_selector": "body",
+    "representations": {}
+  },
+  "readiness": {
+    "url": "https://www.google.com/search?q=site%3Agithub.com%2Faria2%2Faria2+releases+aria2c+configuration+resume+certificate\u0026safe=active",
+    "document_ready_state": "complete",
+    "selector_matched": true,
+    "selector_match_count": 1,
+    "selected_text_length": 1916,
+    "selected_html_length": 477889,
+    "selected_word_count": 305,
+    "body_text_length": 1916,
+    "body_html_length": 477889,
+    "element_count": 1410,
+    "dom_signature": "v2|https://www.google.com/search?q=site%3Agithub.com%2Faria2%2Faria2+releases+aria2c+configuration+resume+certificate\u0026safe=active|complete|1|4d2adb7c|67b7406a",
+    "navigated_from_about_blank": true,
+    "load_seen": true,
+    "network_idle_seen": false,
+    "dom_stable_seen": true,
+    "text_stable_seen": true,
+    "html_stable_seen": true,
+    "content_stable_seen": true,
+    "content_grew_seen": true,
+    "stable_polls": 6,
+    "poll_count": 9,
+    "useful_content_seen": true,
+    "thresholds_met": true,
+    "content_settled_seen": true,
+    "settle": "3s",
+    "settled_for": "3.078562125s",
+    "outcome": "settled",
+    "capture_consistency_checked": true,
+    "capture_consistent": false
+  },
+  "suggested_commands": [
+    "cdp snapshot --target 967412F49F5B86D8995A80B941C144CD --selector body --diagnose-empty --json",
+    "cdp html body --target 967412F49F5B86D8995A80B941C144CD --diagnose-empty --json",
+    "cdp workflow debug-bundle --target 967412F49F5B86D8995A80B941C144CD --out-dir research/aria2/serp/serps/002-site-github-com-aria2-aria2-releases-aria2c-configuration-resume--all-time/page-1/debug-bundle --json"
+  ],
+  "warnings": [
+    "selected content changed while capture artifacts were collected"
+  ]
+}

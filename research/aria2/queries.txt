@@ -1,0 +1,6 @@
+aria2 official manual aria2.conf continue file-allocation ca-certificate
+site:github.com/aria2/aria2 releases aria2c configuration resume certificate
+site:aria2.github.io/manual aria2c control file resume Range header summary-interval
+site:aria2.github.io/manual aria2c async-dns check-certificate ca-certificate
+site:github.com/aria2/aria2 GnuTLS certificate verification check-certificate
+site:gitlab.alpinelinux.org/alpine/apk-tools installed database fields C c checksum commit

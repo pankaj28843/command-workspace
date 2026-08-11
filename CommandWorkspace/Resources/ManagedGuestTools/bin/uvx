@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+# uvx means "resolve current". The Python fallback uses an atomic managed
+# release store because the official x86 uv binary can SIGILL under iSH.
+if [ "${CW_MANAGED_TOOLS_OFFLINE:-0}" = 1 ]; then
+    CW_UVX_REFRESH=0
+else
+    CW_UVX_REFRESH=1
+fi
+export CW_UVX_REFRESH
+exec /usr/bin/python3 -I -B \
+    /opt/commandworkspace/lib/uvx-tool-runner.py "$@"

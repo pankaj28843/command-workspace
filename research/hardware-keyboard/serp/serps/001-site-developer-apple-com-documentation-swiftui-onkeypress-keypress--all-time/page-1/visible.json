@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "index": 0,
+      "tag": "body",
+      "text": "Skip to main content Accessibility help AI Mode All Products Images Short videos Videos Forums More Tools Search Results Web results onKeyPress(keys:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses one or more keys on a hardware keyboard while the view has focus. A set of keys to match against incoming hardware ... onKeyPress(characters:phases:action:) - SwiftUI Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses one or more keys on a hardware keyboard while the view has focus. onKeyPress(phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses a key on a hardware keyboard while the view has focus. func onKeyPress(KeyEquivalent, phases: KeyPress ...Read more onKeyPress(_:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses a key on a hardware keyboard while the view has focus. iOS 17.0+iPadOS 17.0+Mac Catalyst 17.0 ... KeyPress | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui Performs an action if the user presses any key on a hardware keyboard while the view has focus. func onKeyPress(KeyEquivalent, phases: KeyPress ...Read more Input events | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui Performs an action if the user presses any key on a hardware keyboard while the view has focus. func onKeyPress(KeyEquivalent, phases: KeyPress ...Read more Input and event modifiers | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui Performs an action if the user presses one or more keys on a hardware keyboard while the view has focus. func onKeyPress(keys: Set\u003cKeyEquivalent\u003e ...Read more Notices about Filtered Results In order to show you the most relevant results, we have omitted some entries very similar to the 7 already displayed. If you like, you can repeat the search with the omitted results included. Footer links Results are not personalised Denmark Lyngby - From your device - Update location Help Send feedback Privacy Terms",
+      "text_length": 2304,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1512,
+        "height": 1463
+      }
+    }
+  ],
+  "snapshot": {
+    "url": "https://www.google.com/search?q=site%3Adeveloper.apple.com%2Fdocumentation%2Fswiftui+onkeypress+KeyPress+hardware+keyboard+iPad\u0026safe=active",
+    "title": "site:developer.apple.com/documentation/swiftui onkeypress KeyPress hardware keyboard iPad - Google Search",
+    "selector": "body",
+    "count": 1,
+    "items": [
+      {
+        "index": 0,
+        "tag": "body",
+        "text": "Skip to main content Accessibility help AI Mode All Products Images Short videos Videos Forums More Tools Search Results Web results onKeyPress(keys:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses one or more keys on a hardware keyboard while the view has focus. A set of keys to match against incoming hardware ... onKeyPress(characters:phases:action:) - SwiftUI Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses one or more keys on a hardware keyboard while the view has focus. onKeyPress(phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses a key on a hardware keyboard while the view has focus. func onKeyPress(KeyEquivalent, phases: KeyPress ...Read more onKeyPress(_:phases:action:) Apple Developer https://developer.apple.com › swiftui › view › onkeypres... Performs an action if the user presses a key on a hardware keyboard while the view has focus. iOS 17.0+iPadOS 17.0+Mac Catalyst 17.0 ... KeyPress | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui Performs an action if the user presses any key on a hardware keyboard while the view has focus. func onKeyPress(KeyEquivalent, phases: KeyPress ...Read more Input events | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui Performs an action if the user presses any key on a hardware keyboard while the view has focus. func onKeyPress(KeyEquivalent, phases: KeyPress ...Read more Input and event modifiers | Apple Developer Documentation Apple Developer https://developer.apple.com › documentation › swiftui Performs an action if the user presses one or more keys on a hardware keyboard while the view has focus. func onKeyPress(keys: Set\u003cKeyEquivalent\u003e ...Read more Notices about Filtered Results In order to show you the most relevant results, we have omitted some entries very similar to the 7 already displayed. If you like, you can repeat the search with the omitted results included. Footer links Results are not personalised Denmark Lyngby - From your device - Update location Help Send feedback Privacy Terms",
+        "text_length": 2304,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1512,
+          "height": 1463
+        }
+      }
+    ]
+  }
+}
